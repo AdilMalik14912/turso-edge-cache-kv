@@ -1,0 +1,20 @@
+{
+  "name": "turso-edge-cache-kv",
+  "version": "1.0.0",
+  "description": "High-Performance Edge Caching & Database Connection Pooler for Turso / LibSQL Cloud Databases",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "node tests/cache.test.js",
+    "start": "node src/index.js"
+  },
+  "keywords": [
+    "turso",
+    "libsql",
+    "edge-cache",
+    "connection-pooler",
+    "lru-cache",
+    "serverless-db"
+  ],
+  "author": "Adil Malik <dev.parceluncle@gmail.com>",
+  "license": "MIT"
+}
